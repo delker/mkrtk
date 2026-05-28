@@ -1,16 +1,21 @@
-# This is a sample Python script.
-
-# Press Shift+F10 to execute it or replace it with your code.
-# Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
+"""A simple Python module demonstrating basic function structure."""
 
 
-def print_hi(name):
-    # Use a breakpoint in the code line below to debug your script.
-    print(f'Hi, {name}')  # Press Ctrl+F8 to toggle the breakpoint.
+def print_hi(name: str) -> None:
+    """Print a greeting message.
+
+    Args:
+        name: The name to greet.
+    """
+    print(f'Hi, {name}')
 
 
-# Press the green button in the gutter to run the script.
+def main() -> None:
+    """Entry point for the script."""
+    print_hi('World')
+
+
 if __name__ == '__main__':
-    print_hi('PyCharm')
+    main()
 
 
